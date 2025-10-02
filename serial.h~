@@ -1,9 +1,0 @@
-#ifndef __SERIAL_H__
-#def __SERIAL_H__
-
-#include <unistd.h>
-#include <fcntl.h>
-#include <termios.h>
-#include <errno.h>
-
-#endif
